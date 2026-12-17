@@ -1,0 +1,24 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f2f5fa;color:#162943;font:16px/1.5 system-ui,sans-serif}
+main {width:min(650px,94%);margin:4vh auto;background:white;border-radius:18px;box-shadow:0 10px 32px #14274410}
+header {padding:22px 28px;background:#152e50;color:white;border-radius:18px 18px 0 0}
+small {color:#93e6d6;letter-spacing:2px;font-weight:700}
+h1 {font-size:clamp(24px,4vw,31px);margin:6px 0;overflow-wrap:anywhere}
+form,section {padding:24px 28px}
+.grid {display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field,fieldset {display:block;margin:0 0 16px;min-width:0;font-weight:600}
+fieldset,legend {padding:0;border:0}
+legend {margin-bottom:8px}
+input,select,button {font:inherit;accent-color:#006855}
+.field input,select {display:block;background:white;color:inherit;font-weight:400;border:1px solid #a7b6ca;padding:10px;margin-top:5px;width:100%;border-radius:8px}
+fieldset label {display:inline-flex;align-items:center;gap:6px;margin:0 12px 10px 0;font-weight:400}
+button {border:0;border-radius:9px;background:#006855;color:white;font-weight:600;width:100%;padding:12px;cursor:pointer}
+button:hover {background:#004e40}
+.error {display:block;font-size:14px;color:#ae2635;margin-top:4px}
+p {margin:0 0 18px;color:#485f7c}
+h2 {font-size:19px;margin:0}
+dl {display:grid;grid-template-columns:35% 1fr;gap:10px;margin:10px 0 24px}
+dt {color:#475e7b}
+dd {margin:0;font-weight:600;overflow-wrap:anywhere}
+section form {padding:0}
+@media(max-width:540px){.grid,dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}form,section,header{padding:18px}}
