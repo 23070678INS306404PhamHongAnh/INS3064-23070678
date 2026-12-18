@@ -1,0 +1,39 @@
+# OBS recording plan
+
+**Playlist name** — INS3064 - 23070678 - Pham Hong Anh
+
+**Visibility** — Unlisted or Public. Playlist URL pending.
+
+Record each assignment with spoken narration. Show the result, demonstrate a relevant input or edge case and briefly explain the code. Follow the individual homework checklist for the 1–2 minute demos. After uploading, add each URL to the weekly README and the [course index](README.md). Use these English titles for the recordings.
+
+| Suggested video title | Link |
+| --- | --- |
+| INS3064 · Session 01 Exercises · Introduction to PHP · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 01 · Personal portfolio · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 02 Exercises · Programming with PHP · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 02 · Student grade calculator · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 03 Exercises · Dynamic websites and forms · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 03 · Registration and survey · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 04 Exercises · Introduction to MySQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 04 · University database · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/5J_SI2YGhQE) |
+| INS3064 · Session 05 Exercises · Introduction to SQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 05 · University queries · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/xIt_ktxOdhE) |
+| INS3064 · Session 06 Exercises · Database design · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 06 · Online bookstore design · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/nACGrJ9K80o) |
+| INS3064 · Session 07 Exercises · Advanced SQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 07 · Bookstore reports · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/q7OCwQmg4cA) |
+| INS3064 · Session 08 Exercises · Midterm review · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 09 Exercises · Error handling and debugging · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 09 · Robust calculator · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/05kVaoXkbcY) |
+| INS3064 · Session 10 Exercises · PHP with MySQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 10 · Contact manager · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/ZRxA5WV65bo) |
+| INS3064 · Session 11 Exercises · Object-oriented PHP and MVC · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 11 · MVC contact manager · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 12 Exercises · Web application development · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 12 · Product management · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 13 Exercises · Cookies and sessions · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 13 · Authentication and profiles · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 14 Exercises · Web application security · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 14 · Security audit · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 15 Exercises · jQuery and AJAX · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Homework 15 · AJAX product management · Pham Hong Anh · 23070678 | Pending |

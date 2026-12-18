@@ -1,0 +1,7 @@
+body{margin:6vh auto;padding:24px;width:min(86%,680px);font:17px/1.6 system-ui;color:#17374a;background:#eff6fa}
+main,form,table{background:white;border-radius:14px;padding:22px;box-shadow:0 6px 24px #143e5312}
+h1,h2{color:#075f64;margin:0 0 12px}
+input,select,textarea,button{box-sizing:border-box;display:block;margin:4px 0 14px;width:100%;padding:9px;font:inherit;border:1px solid #9baebc;border-radius:7px}
+button{background:#075f64;color:white;cursor:pointer}
+td,th{padding:5px;text-align:center;border-bottom:1px solid #e0ebef}
+table{width:100%}
