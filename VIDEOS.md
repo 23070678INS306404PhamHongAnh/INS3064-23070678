@@ -1,26 +1,26 @@
 # OBS recording plan
 
-**Playlist name** — INS3064 - 23070678 - Pham Hong Anh
+**Required playlist name** — INS3064 - 23070678 - Pham Hong Anh
 
-**Visibility** — Unlisted or Public. Playlist URL pending.
+[YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM) · Unlisted. The Week 01–07 exercise demos and Homework 02–03 demos use automated walkthroughs with AI narration.
 
 Record each assignment with spoken narration. Show the result, demonstrate a relevant input or edge case and briefly explain the code. Follow the individual homework checklist for the 1–2 minute demos. After uploading, add each URL to the weekly README and the [course index](README.md). Use these English titles for the recordings.
 
 | Suggested video title | Link |
 | --- | --- |
-| INS3064 · Session 01 Exercises · Introduction to PHP · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 01 Exercises · Introduction to PHP · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/-9KyucduuH8) |
 | INS3064 · Homework 01 · Personal portfolio · Pham Hong Anh · 23070678 | Pending |
-| INS3064 · Session 02 Exercises · Programming with PHP · Pham Hong Anh · 23070678 | Pending |
-| INS3064 · Homework 02 · Student grade calculator · Pham Hong Anh · 23070678 | Pending |
-| INS3064 · Session 03 Exercises · Dynamic websites and forms · Pham Hong Anh · 23070678 | Pending |
-| INS3064 · Homework 03 · Registration and survey · Pham Hong Anh · 23070678 | Pending |
-| INS3064 · Session 04 Exercises · Introduction to MySQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 02 Exercises · Programming with PHP · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/QOJa0p1M2ck) |
+| INS3064 · Homework 02 · Student grade calculator · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/fIbgKJQXy7k) |
+| INS3064 · Session 03 Exercises · Dynamic websites and forms · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/JGfoOUjdQL0) |
+| INS3064 · Homework 03 · Registration and survey · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/kOle2ctAmbc) |
+| INS3064 · Session 04 Exercises · Introduction to MySQL · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/teN8Jr3bluI) |
 | INS3064 · Homework 04 · University database · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/5J_SI2YGhQE) |
-| INS3064 · Session 05 Exercises · Introduction to SQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 05 Exercises · Introduction to SQL · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/5cSpEQf7glk) |
 | INS3064 · Homework 05 · University queries · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/xIt_ktxOdhE) |
-| INS3064 · Session 06 Exercises · Database design · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 06 Exercises · Database design · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/ZEpWdx9AHbM) |
 | INS3064 · Homework 06 · Online bookstore design · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/nACGrJ9K80o) |
-| INS3064 · Session 07 Exercises · Advanced SQL · Pham Hong Anh · 23070678 | Pending |
+| INS3064 · Session 07 Exercises · Advanced SQL · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/IpT7CSoqvng) |
 | INS3064 · Homework 07 · Bookstore reports · Pham Hong Anh · 23070678 | [Watch](https://youtu.be/q7OCwQmg4cA) |
 | INS3064 · Session 08 Exercises · Midterm review · Pham Hong Anh · 23070678 | Pending |
 | INS3064 · Session 09 Exercises · Error handling and debugging · Pham Hong Anh · 23070678 | Pending |

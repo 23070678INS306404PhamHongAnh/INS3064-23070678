@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Exercise 04 demo on YouTube](https://youtu.be/teN8Jr3bluI) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Session 04 exercises — Introduction to MySQL
 

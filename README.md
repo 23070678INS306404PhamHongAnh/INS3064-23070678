@@ -10,13 +10,13 @@ The repository already used the required name, `INS3064-23070678`. The previous 
 
 | Week | Exercises | Homework | Exercise demo | Homework demo |
 | --- | --- | --- | --- | --- |
-| 01 | [Introduction to PHP](week-01/exercise/) | [Personal portfolio](week-01/homework/) | Pending | Pending |
-| 02 | [Programming with PHP](week-02/exercise/) | [Student grade calculator](week-02/homework/) | Pending | Pending |
-| 03 | [Dynamic websites and forms](week-03/exercise/) | [Registration and survey](week-03/homework/) | Pending | Pending |
-| 04 | [Introduction to MySQL](week-04/exercise/) | [University database](week-04/homework/) | Pending | [Watch](https://youtu.be/5J_SI2YGhQE) |
-| 05 | [Introduction to SQL](week-05/exercise/) | [University queries](week-05/homework/) | Pending | [Watch](https://youtu.be/xIt_ktxOdhE) |
-| 06 | [Database design](week-06/exercise/) | [Online bookstore design](week-06/homework/) | Pending | [Watch](https://youtu.be/nACGrJ9K80o) |
-| 07 | [Advanced SQL](week-07/exercise/) | [Bookstore reports](week-07/homework/) | Pending | [Watch](https://youtu.be/q7OCwQmg4cA) |
+| 01 | [Introduction to PHP](week-01/exercise/) | [Personal portfolio](week-01/homework/) | [Watch](https://youtu.be/-9KyucduuH8) | Pending |
+| 02 | [Programming with PHP](week-02/exercise/) | [Student grade calculator](week-02/homework/) | [Watch](https://youtu.be/QOJa0p1M2ck) | [Watch](https://youtu.be/fIbgKJQXy7k) |
+| 03 | [Dynamic websites and forms](week-03/exercise/) | [Registration and survey](week-03/homework/) | [Watch](https://youtu.be/JGfoOUjdQL0) | [Watch](https://youtu.be/kOle2ctAmbc) |
+| 04 | [Introduction to MySQL](week-04/exercise/) | [University database](week-04/homework/) | [Watch](https://youtu.be/teN8Jr3bluI) | [Watch](https://youtu.be/5J_SI2YGhQE) |
+| 05 | [Introduction to SQL](week-05/exercise/) | [University queries](week-05/homework/) | [Watch](https://youtu.be/5cSpEQf7glk) | [Watch](https://youtu.be/xIt_ktxOdhE) |
+| 06 | [Database design](week-06/exercise/) | [Online bookstore design](week-06/homework/) | [Watch](https://youtu.be/ZEpWdx9AHbM) | [Watch](https://youtu.be/nACGrJ9K80o) |
+| 07 | [Advanced SQL](week-07/exercise/) | [Bookstore reports](week-07/homework/) | [Watch](https://youtu.be/IpT7CSoqvng) | [Watch](https://youtu.be/q7OCwQmg4cA) |
 | 08 | [Midterm review](week-08/exercise/) | [Midterm exam](week-08/homework/) | Pending | Not assigned |
 | 09 | [Error handling and debugging](week-09/exercise/) | [Robust calculator](week-09/homework/) | Pending | [Watch](https://youtu.be/05kVaoXkbcY) |
 | 10 | [PHP with MySQL](week-10/exercise/) | [Contact manager](week-10/homework/) | Pending | [Watch](https://youtu.be/ZRxA5WV65bo) |
@@ -28,7 +28,7 @@ The repository already used the required name, `INS3064-23070678`. The previous 
 
 ## OBS and YouTube
 
-**INS3064 - 23070678 - Pham Hong Anh** · Playlist URL pending. Use Unlisted or Public visibility. The table links existing recordings and marks missing uploads as pending.
+[YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM) · Unlisted. The Week 01–07 exercise demos and Homework 02–03 demos use automated walkthroughs with AI narration. The table links existing recordings and marks missing uploads as pending.
 
 ## Midterm grading
 

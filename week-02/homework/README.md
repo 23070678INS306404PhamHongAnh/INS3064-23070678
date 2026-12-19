@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Homework 02 demo on YouTube](https://youtu.be/fIbgKJQXy7k) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Week 02 — Student Grade Calculator
 

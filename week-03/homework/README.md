@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Homework 03 demo on YouTube](https://youtu.be/kOle2ctAmbc) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Week 03 — Registration and programming survey
 

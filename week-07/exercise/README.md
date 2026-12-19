@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Exercise 07 demo on YouTube](https://youtu.be/IpT7CSoqvng) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Session 07 exercises — Advanced SQL
 

@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Exercise 05 demo on YouTube](https://youtu.be/5cSpEQf7glk) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Session 05 exercises — Introduction to SQL
 

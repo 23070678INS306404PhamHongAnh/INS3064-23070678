@@ -1,4 +1,6 @@
-**YouTube demo** — Link pending upload.
+[Watch the Exercise 02 demo on YouTube](https://youtu.be/QOJa0p1M2ck) · [YouTube playlist](https://www.youtube.com/playlist?list=PLRI8RGujpWyM)
+
+Automated walkthrough with AI narration.
 
 # Session 02 exercises — Programming with PHP
 
