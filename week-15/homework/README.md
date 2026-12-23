@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 15 on YouTube](https://youtu.be/26rq7xKNKT4) · [Playlist](https://www.youtube.com/playlist?list=PLTqNNBiIT-u8)
 
 # Week 15 — AJAX product management
 

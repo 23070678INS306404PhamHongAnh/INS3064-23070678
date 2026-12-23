@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 09 on YouTube](https://youtu.be/k1GsJr_lnD0) · [Playlist](https://www.youtube.com/playlist?list=PLTqNNBiIT-u8)
 
 # Session 09 exercises — Error handling and debugging
 

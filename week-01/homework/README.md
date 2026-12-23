@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 01 on YouTube](https://youtu.be/qF3KooCOgKE) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Week 01 — Personal portfolio
 

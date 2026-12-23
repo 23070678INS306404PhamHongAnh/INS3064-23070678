@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 14 on YouTube](https://youtu.be/zFU24EwNtBo) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Session 14 exercises — Web application security
 

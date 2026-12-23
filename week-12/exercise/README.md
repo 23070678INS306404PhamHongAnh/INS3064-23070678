@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 12 on YouTube](https://youtu.be/ZhnTmdVsY8Q) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Session 12 exercises — Web application development
 

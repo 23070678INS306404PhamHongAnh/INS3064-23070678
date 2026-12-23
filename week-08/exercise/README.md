@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 08 on YouTube](https://youtu.be/gjmpIP5xOUE) · [Playlist](https://www.youtube.com/playlist?list=PLTqNNBiIT-u8)
 
 # Session 08 exercises — Midterm review
 

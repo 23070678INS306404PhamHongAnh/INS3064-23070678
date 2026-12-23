@@ -1,4 +1,4 @@
-[Watch the Week 10 demo on YouTube](https://youtu.be/ZRxA5WV65bo)
+[Watch Homework 10 on YouTube](https://youtu.be/w4SbD9E8QLU) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0) · [Earlier recording](https://youtu.be/ZRxA5WV65bo)
 
 # Week 10 — PHP and MySQL contact manager
 

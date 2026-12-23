@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 12 on YouTube](https://youtu.be/ayyn5-AFxjw) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Week 12 — Product and category management
 

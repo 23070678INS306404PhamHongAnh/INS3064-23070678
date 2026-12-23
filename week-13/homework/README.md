@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 13 on YouTube](https://youtu.be/YB4USwpbyks) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Week 13 — Accounts, sessions and persistent login
 

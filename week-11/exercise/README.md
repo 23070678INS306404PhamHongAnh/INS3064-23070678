@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 11 on YouTube](https://youtu.be/9wA6hheL2b4) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Session 11 exercises — Object-oriented PHP and MVC
 

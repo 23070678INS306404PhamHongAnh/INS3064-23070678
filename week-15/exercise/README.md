@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 15 on YouTube](https://youtu.be/7k6SxRPbg8g) · [Playlist](https://www.youtube.com/playlist?list=PLTqNNBiIT-u8)
 
 # Session 15 exercises — jQuery and AJAX
 

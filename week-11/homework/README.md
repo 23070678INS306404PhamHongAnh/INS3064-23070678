@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 11 on YouTube](https://youtu.be/17jPfiZIcRo) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Week 11 — Contact Manager with MVC
 

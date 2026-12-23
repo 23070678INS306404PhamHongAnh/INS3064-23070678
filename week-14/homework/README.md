@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Homework 14 on YouTube](https://youtu.be/D_rYkOmbnbo) · [Playlist](https://www.youtube.com/playlist?list=PLTqNNBiIT-u8)
 
 # Week 14 — Securing the inventory application
 

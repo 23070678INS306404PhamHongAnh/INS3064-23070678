@@ -1,4 +1,4 @@
-**YouTube demo** — Link pending upload.
+[Watch Exercise 13 on YouTube](https://youtu.be/glqWq0SW6ow) · [Playlist](https://www.youtube.com/playlist?list=PLBNpzX_oT-R0)
 
 # Session 13 exercises — Cookies and sessions
 
